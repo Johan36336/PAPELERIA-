@@ -1,0 +1,151 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Papelería Los Gavilanes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="src/img/logo.png" type="image/x-icon">
+    <script src="src/contador.js"></script>
+
+</head>
+<body>
+    <nav>
+        <img src="src/img/logog.png" alt="Logo Papelería" height="100">
+        <ul>
+            <li><a href="/Frontend/index.html">INICIO</a></li>
+            <li><a href="/Frontend/productos.html" class="active">PRODUCTOS</a></li>
+            <li><a href="/Frontend/contacto.html">CONTACTO</a></li>
+            <li><a href="/Frontend/sucursales.html">SUCURSALES</a></li>
+            <li>
+        <a href="/Frontend/carrito.html">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="vertical-align: middle; margin-right: 6px;">
+            <path d="M0 1a1 1 0 011-1h1.5a.5.5 0 01.485.379L3.89 4H14.5a.5.5 0 01.491.592l-1.5 8A.5.5 0 0113 13H4a.5.5 0 01-.491-.408L1.01 2H1a1 1 0 01-1-1zm3.14 4l1.25 6h7.218l1.25-6H3.14zM5 14a1 1 0 100 2 1 1 0 000-2zm7 1a1 1 0 11-2 0 1 1 0 012 0z"/>
+          </svg>
+        </a>
+      </li>
+        </ul>
+    </nav>
+
+    <header class="header-productos">
+        <p>.</p>
+        <p>.</p>
+    </header>
+
+    <section class="productos">
+        <div class="producto">
+            <img src="src/img/Productos/cuaderno.jpg" alt="Cuaderno">
+            <h3>Cuaderno Profesional</h3>
+            <p>$50.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Cuaderno Profesional', 50, 'src/img/Productos/cuaderno.jpg')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/cajacolores.jpg" alt="Colores">
+            <h3>Caja de Colores</h3>
+            <p>$35.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Caja de Colores', 35, 'src/img/Productos/cajacolores.jpg')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/mochi.webp" alt="Mochila">
+            <h3>Mochila Escolar</h3>
+            <p>$180.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Mochila Escolar', 180, 'src/img/Productos/mochi.webp')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/compa.jpg" alt="Compás">
+            <h3>Compás</h3>
+            <p>$23.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Compás', 23, 'src/img/Productos/compa.jpg')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/paquetelapiz.jpg" alt="Lápices">
+            <h3>Paquete de Lápices</h3>
+            <p>$30.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Paquete de Lápices', 30, 'src/img/Productos/paquetelapiz.jpg')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/tije.webp" alt="Tijeras">
+            <h3>Tijeras</h3>
+            <p>$135.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Tijeras', 135, 'src/img/Productos/tije.webp')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/pega.jpg" alt="Pegamento">
+            <h3>Pegamento</h3>
+            <p>$25.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Pegamento', 25, 'src/img/Productos/pega.jpg')">Agregar al carrito</a>
+        </div>
+
+        <div class="producto">
+            <img src="src/img/Productos/reg.jpg" alt="Reglas">
+            <h3>Paquete de Reglas</h3>
+            <p>$45.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Paquete de Reglas', 45, 'src/img/Productos/reg.jpg')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/lapicera.webp" alt="Lapicera">
+            <h3>Lapicera</h3>
+            <p>$50.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Lapicera', 50, 'src/img/Productos/lapicera.webp')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/marcatextos.jpg" alt="Marcatextos">
+            <h3>Paquete de Marcatextos</h3>
+            <p>$58.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Paquete de Marcatextos', 58, 'src/img/Productos/marcatextos.jpg')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/postips.jpg" alt="Postips">
+            <h3>Postips</h3>
+            <p>$35.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Postips', 35, 'src/img/Productos/postips.jpg')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/carpeta.webp" alt="Carpeta">
+            <h3>Carpeta</h3>
+            <p>$45.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Carpeta', 45, 'src/img/Productos/carpeta.webp')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/borrador.jpg" alt="Borrador">
+            <h3>Borrador</h3>
+            <p>$5.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Borrador', 5, 'src/img/Productos/borrador.jpg')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/lapices.jpg" alt="Hojas de color">
+            <h3>Paquete de lapices</h3>
+            <p>$49.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Paquete de lapices', 49, 'src/img/Productos/lapices.jpg')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/hojasdecolor.jpg" alt="Hojas de color">
+            <h3>Paquete de hojas de color</h3>
+            <p>$345.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Paquete de hohas de color', 345, 'src/img/Productos/hojasdecolor.jpg')">Agregar al carrito</a>
+        </div>
+        <div class="producto">
+            <img src="src/img/Productos/plumas.webp" alt="Reglas">
+            <h3>Paquete de plumas</h3>
+            <p>$59.00 MXN</p>
+            <a href="#" class="btn" onclick="agregarAlCarrito('Paquete de plumas', 59, 'src/img/Productos/plumas.webp')">Agregar al carrito</a>
+        </div>
+    </section>
+<!-- Script para agregar productos al carrito -->
+<script>
+    function agregarAlCarrito(nombre, precio, imagen) {
+        let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+        carrito.push({ nombre, precio, imagen });
+        localStorage.setItem("carrito", JSON.stringify(carrito));
+        alert(`${nombre} fue agregado al carrito`);
+    }
+</script>
+
+</body>
+</html>

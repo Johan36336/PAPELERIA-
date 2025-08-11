@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Sucursales | Papelería</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="src/img/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+  <script src="src/contador.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+  
+  <style>
+    :root { 
+      --Primary-Blue: #1E3A8A;
+      --Secondary-Blue: #3B82F6;
+      --Light-Blue: #93C5FD;
+      --White: #FFFFFF;
+      --Gray: #6B7280;
+      --Dark-Gray: #374151;
+      --background: #007EC8;
+    }
+
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: url(src/img/Productos/fondo\ sucursal.jpg) no-repeat center center fixed;
+    background-size: cover; /* Ajusta la imagen para cubrir toda la pantalla */
+    text-align: center;
+    color: var(--Dark-Gray);
+}
+
+    .content {
+      padding: 120px 20px 40px;
+    }
+
+    .description {
+      font-size: 20px;
+      color: #ffffff;
+      margin: 20px 0;
+      text-shadow: 1px 1px 2px #000000;
+    }
+
+
+    .location {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .location:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.8);
+    }
+
+    .location iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+
+    .info p {
+      margin: 5px 0;
+      font-size: 16px;
+    }
+
+    .btn-maps {
+      display: inline-block;
+      padding: 10px 15px;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #fff;
+      background-color: #69c2f5;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .btn-maps:hover {
+    background-color: var(--White);
+    color: #69c2f5; 
+}
+
+
+    .hours-container {
+      margin-top: 20px;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (max-width: 1200px) {
+      .location {
+        width: calc(50% - 40px);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .location {
+        width: calc(100% - 40px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <img src="src/img/logog.png" alt="Logo Papelería">
+  <ul>
+      <li><a href="/Frontend/index.html">INICIO</a></li>
+      <li><a href="/Frontend/productos.html">PRODUCTOS</a></li>
+      <li><a href="/Frontend/contacto.html">CONTACTO</a></li>
+      <li><a href="/Frontend/sucursales.html" class="current">SUCURSALES</a></li>
+      <li>
+        <a href="/Frontend/carrito.html">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="vertical-align: middle; margin-right: 6px;">
+            <path d="M0 1a1 1 0 011-1h1.5a.5.5 0 01.485.379L3.89 4H14.5a.5.5 0 01.491.592l-1.5 8A.5.5 0 0113 13H4a.5.5 0 01-.491-.408L1.01 2H1a1 1 0 01-1-1zm3.14 4l1.25 6h7.218l1.25-6H3.14zM5 14a1 1 0 100 2 1 1 0 000-2zm7 1a1 1 0 11-2 0 1 1 0 012 0z"/>
+          </svg>
+        </a>
+      </li>
+  </ul>
+</nav>
+
+<header class="header-sucursales">
+    <h1>Nuestras Sucursales</h1>
+    <p>Ven avisitarnos y encuentra tus utiles favoritos.</p>
+</header>
+
+  <div class="locations-container">
+    <div class="location">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57466.379033568846!2d-100.70382714271545!3d25.8151616800376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86882762d8196f6b%3A0x713cf23ce47296a6!2sPapeler%C3%ADa%20HI!5e0!3m2!1ses-419!2smx!4v1741888266941!5m2!1ses-419!2smx"  
+        loading="lazy">
+      </iframe>
+      <div class="info">
+        <p class="address">Sta. Margarita, 66012 García, N.L.</p>
+        <p class="phone">Tel: 81-1174-5638</p>
+      </div>
+    </div>
+
+    <div class="location">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57496.39986318178!2d-100.47895073890683!3d25.753217528333973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662972fab031469%3A0x91a125bc8de1f5f1!2sPAPELERIA%20S.O.S!5e0!3m2!1ses-419!2smx!4v1741893929773!5m2!1ses-419!2smx" 
+        loading="lazy">
+      </iframe>
+      <div class="info">
+        <p class="address">Real de Cumbres 716,64346 Monterrey, N.L.</p>
+        <p class="phone">Tel: 81-1352-5399</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hours-container">
+    <h2>Horario de Atención</h2>
+    <p>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+    <p>Sábados: 8:00 AM - 2:00 PM</p>
+    <p>Domingos: Cerrado</p>
+  </div>
+</div>
+
+</body>
+</html>

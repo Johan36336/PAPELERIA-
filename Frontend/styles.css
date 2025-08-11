@@ -1,0 +1,699 @@
+:root{ 
+    --Primary-Blue:#1E3A8A;
+    --Secondary-Blue:#3B82F6;
+    --Light-Blue:#93C5FD;
+    --White:#FFFFFF;
+    --Gray:#6B7280;
+    --Dark-Gray:#374151;
+    --background:#007EC8;
+}
+
+/*----------------------------------------------------BASE-------------------------------------------------*/
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif 
+}
+/* Suavizado del scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+#inicio {
+    scroll-margin-top: 100px;
+}
+
+/* Estilos de la barra de desplazamiento */
+::-webkit-scrollbar {
+    width: 8px; /* Ancho de la barra */
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 30px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #bbb;
+}
+
+/* ------------------------------------------------- NAV BAR ------------------------------------------ */
+nav {
+    background-color: var(--Primary-Blue); 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    box-sizing: border-box;
+    color: var(--White);
+    padding: 1em;
+}
+
+/*logo*/
+nav img {
+    width: 35px; 
+    height: auto; 
+}
+
+nav ul {
+    list-style-type: none; /* Sin puntos de lista */
+    margin: 0; 
+    padding: 0; 
+    display: flex; /* Disponer los elementos en una fila */
+    gap: 20px; 
+    align-items: center; 
+}
+
+nav ul li a {
+    color: var(--White); 
+    text-decoration: none; 
+    font-size: 16px; 
+    padding: 5px 10px; 
+    transition: color 0.3s; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif 
+}
+
+nav ul li a:hover {
+    color: var(--Light-Blue); 
+}
+
+nav ul li a.current {
+    border-bottom: 2px solid var(--Light-Blue);
+    padding-bottom: 5px; 
+}
+
+/* Enlace de INICIO */
+nav ul li a[href="#inicio"] {
+    color: var(--Light-Blue); 
+}
+
+
+/*---------------------------------------- SECCION INICIO ---------------------------------------------*/
+
+#inicio {
+    background-image: url(src/img/blue-office-utensils-desk.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--White);
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 90vh; 
+    border-bottom: 3px solid var(--Secondary-Blue);
+}
+
+#inicio h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 50%;
+    font-size: 50px;
+    margin: 25px; 
+    padding: 0; 
+    color: var(--White);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); 
+}
+
+#inicio h1 .highlight {
+    color: var(--Light-Blue);
+    text-shadow: 2px 2px 5px rgba(60, 60, 60, 0.5);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#inicio p {
+    padding: 0;
+    font-size: 20px; 
+    margin: 25px; 
+    color: var(--White); 
+    max-width: 450px; /* Máximo ancho del párrafo */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#inicio .btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--Secondary-Blue);
+    color: var(--White);
+    text-decoration: none;
+    font-size: 20px;
+    border: 2px solid var(--Light-Blue);
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    transition: box-shadow 0.5s, background-color 0.5s, color 0.5s; 
+    z-index: 1;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#inicio .btn:hover {
+    box-shadow: 0 0 10px var(--Gray), 0 0 20px var(--Gray), 0 0 30px var(--Gray);
+    background-color: var(--White);
+    color: var(--Primary-Blue);
+}
+
+/* ------------------------------------------ SECCION MARCAS (inicio) ------------------------------------------------------ */
+
+#Marcas {
+    background-color: var(--Color-Nieve);
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+    box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#Marcas h2 {
+    color: var(--background);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    text-align: center;
+}
+
+/* contenedor  slider */
+#Marcas .slider {
+    width: 75vw;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+    opacity: 90%;
+}
+
+
+#Marcas .slide-track {
+    display: flex;
+    animation: scroll 80s linear infinite;
+    width: calc(200px * 34 * 2);
+}
+
+
+#Marcas .slide {
+    flex: 0 0 auto;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+
+#Marcas .slide img {
+    width: 100%;
+    height: auto;
+    max-width: 100px; 
+    max-height: 100px; 
+}
+
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/*-------------------------------------SECCION SOBRE NOSOTROS(inicio)---------------------------------*/
+
+
+
+#nosotros h2 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    color:var(--background);
+
+    
+}
+
+
+#nosotros {
+    background-image: url(src/img/Productos/fondo\ utiles.jpg);
+    padding: 60px 20px;
+}
+
+#nosotros p{
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Contenedor principal */
+.info {
+    width: 80%;
+    display: block;
+    margin:auto;
+    padding-top: 100px;
+    
+}
+
+.contenido {
+    float: left;
+    width: 55%;
+}
+
+.imagensb {
+    float: right;
+    width: 40%;
+}
+.imagensb img{
+    width: 70%;
+    height: auto;
+    margin-left: 15%;
+}
+
+#nosotros .button a{
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--background);
+    color: var(--White);
+    text-decoration: none;
+    font-size: 20px;
+    border: 2px solid var(--Light-Blue);
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    margin-bottom: 5%;
+    transition: box-shadow 0.5s, background-color 0.5s, color 0.5s; 
+    z-index: 1;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#nosotros .btn:hover {
+    box-shadow: 0 0 10px var(--Gray), 0 0 20px var(--Gray), 0 0 30px var(--Gray);
+    background-color: var(--White);
+    color: var(--Primary-Blue);
+}
+/*------------------------------------------------PRODUCTOS-------------------------------------- */
+
+.productos {
+    background-image: url(src/img/blue-office-utensils-desk.jpg);
+    background-size: cover; /* Ajusta la imagen para cubrir toda la sección */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+}
+
+.header-productos {
+    color: var(--Primary-Blue);
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url(src/img/banner2.png);
+        background-size: cover; /* Ajusta la imagen para cubrir toda la sección */
+        background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+
+}
+
+.header-productos h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.header-productos p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: white;
+}
+
+/* Sección de productos */
+.productos {
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.producto h3 {
+    font-size: 1.3rem;
+    color: #1E3A8A;
+}
+
+.producto p {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Botón */
+.btn {
+    display: inline-block;
+    background-color:var(--background);
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color:#B7DEE7;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text, .image {
+        width: 100%;
+    }
+
+    .image {
+        margin-top: 20px;
+    }
+}
+/*-------------------------------------------SECCION UBICACIONES-----------------------------------------------*/
+.locations-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    max-width: 95%; 
+    margin: auto;
+}
+
+.location {
+    width: calc(40% - 40px); 
+}
+
+.header-sucursales h1{
+    color: var(--Primary-Blue);
+}
+
+.header-sucursales p{
+    color:var(--Primary-Blue)
+}
+
+/* Ajuste para pantallas medianas */
+@media (max-width: 1200px) {
+    .location {
+        width: calc(45% - 40px); 
+    }
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 768px) {
+    .location {
+        width: calc(100% - 40px); 
+    }
+}
+
+
+@media (max-width: 768px) {
+  .location {
+    width: 100%; 
+  }
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.4s ease-in-out, filter 0.4s ease-in-out;
+}
+
+.producto img:hover {
+    transform: rotate(5deg) scale(1.05); 
+    filter: brightness(1.2); 
+}
+    /*--------------------------------- SECCION DE CONTACTO(YAHIRIN) ---------------------------------------*/
+    
+
+
+        /*--------------------------------- SECCION DE CARRITO ---------------------------------------*/
+
+    
+/* Estilos para el encabezado del carrito */
+.header-carrito {
+  background-color: #f4f6f8;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 2px solid #ddd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Contenedor de productos */
+.carrito {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Producto individual */
+.producto-carrito {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  gap: 1rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.producto-carrito:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.producto-carrito img {
+  width: 100px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.detalle-producto {
+  flex-grow: 1;
+}
+
+.detalle-producto h3 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.detalle-producto p {
+  margin: 0;
+  color: #666;
+  font-weight: 600;
+}
+
+/* Botón eliminar */
+.producto-carrito button {
+  background-color: #ff4d4f;
+  border: none;
+  color: white;
+  padding: 0.5rem 1.1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.producto-carrito button:hover {
+  background-color: #d9363e;
+}
+
+/* Total carrito */
+.total-carrito {
+  text-align: right;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111;
+  border-top: 3px solid #ddd;
+  padding-top: 1rem;
+}
+
+/* Mensaje carrito vacío */
+.carrito-vacio {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #777;
+  font-style: italic;
+  padding: 3rem 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .producto-carrito {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .producto-carrito img {
+    width: 100%;
+    max-width: 200px;
+    margin-bottom: 0.7rem;
+  }
+  .producto-carrito button {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+  }
+  .total-carrito {
+    font-size: 1.3rem;
+  }
+}
+
+/*----------------FORMA DE PAGO----------------------*/
+
+#card-element {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+#submit {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.75rem 1.8rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: #2563eb;
+}
+
+#error-message {
+  color: red;
+  margin-top: 0.5rem;
+  min-height: 20px;
+}
+
+#btn-finalizar {
+  background-color: var(--background);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#btn-finalizar:hover {
+  background-color: #45a049;
+}
+
+/*---------------------------------------DISEÑO LOGIN----------------------*/
+
+/* Fondo general */
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(src/img/education-concept-with-school-supplies-white.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+}
+
+/* Secciones del formulario */
+.form-section {
+  width: 100%;
+  max-width: 400px;
+  margin: 40px auto;
+  border-radius: 12px;
+  padding: 30px;
+
+  /* Fondo con imagen */
+  background-image: url('src/img/Productos/fondo contacto.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Fondo de respaldo si la imagen no carga */
+  background-color: #f0f0f0;
+
+  /* Sombra */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Encabezados */
+h1, h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Etiquetas */
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Campos de entrada */
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* Checkbox y su texto */
+input[type="checkbox"] {
+  margin-top: 15px;
+  margin-right: 8px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+label[for*="togglePassword"] {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: normal;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Botones */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}

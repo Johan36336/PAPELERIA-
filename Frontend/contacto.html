@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="src/img/logo.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="src/contador.js"></script>
+  <style>
+    :root {
+      --Primary-Blue: #1E3A8A;
+      --Secondary-Blue: #3B82F6;
+      --Light-Blue: #93C5FD;
+      --White: #FFFFFF;
+      --Gray: #6B7280;
+      --Dark-Gray: #374151;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('src/img/Productos/fondo contacto.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--Dark-Gray);
+    }
+    
+
+    .contact-section {
+      background: linear-gradient(to bottom, #ffffff, #d4eaff);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      width: 90%;
+      max-width: 600px;
+      text-align: center;
+      margin: 80px auto;
+    }
+
+    .contact-section h2 {
+      color: var(--Primary-Blue);
+      margin-bottom: 25px;
+      font-weight: 600;
+    }
+
+    .form-group {
+      position: relative;
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 20px 12px;
+      font-size: 12px;
+      border: 2px solid var(--Secondary-Blue);
+      border-radius: 6px;
+      background: var(--White);
+      outline: none;
+      transition: border 0.3s;
+      box-sizing: border-box;
+    }
+
+    .form-group label {
+      position: absolute;
+      left: 5px;
+      top: 1px;
+      background-color: #fff;
+      padding: 0 6px;
+      color: var(--Gray);
+      font-size: 16px;
+      pointer-events: none;
+      transition: 0.2s ease all;
+    }
+
+    .form-group input:focus + label,
+    .form-group input:not(:placeholder-shown) + label,
+    .form-group textarea:focus + label,
+    .form-group textarea:not(:placeholder-shown) + label {
+      top: -10px;
+      font-size: 13px;
+      color: var(--Secondary-Blue);
+    }
+
+    .contact-form button {
+      padding: 12px 24px;
+      background: var(--Secondary-Blue);
+      color: var(--White);
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: var(--Primary-Blue);
+    }
+
+    .google-form-button {
+      display: inline-flex;
+      align-items: center;
+      background: #4285F4;
+      color: #fff;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+
+    .google-form-button:hover {
+      background: #3367d6;
+    }
+
+    .google-form-button svg {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <img src="src/img/logog.png" alt="Logo Papelería">
+    <ul>
+      <li><a href="/Frontend/index.html">INICIO</a></li>
+      <li><a href="/Frontend/productos.html">PRODUCTOS</a></li>
+      <li><a href="/Frontend/contacto.html" class="current">CONTACTO</a></li>
+      <li><a href="/Frontend/sucursales.html">SUCURSALES</a></li>
+      <li>
+        <a href="/Frontend/carrito.html">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="vertical-align: middle; margin-right: 6px;">
+            <path d="M0 1a1 1 0 011-1h1.5a.5.5 0 01.485.379L3.89 4H14.5a.5.5 0 01.491.592l-1.5 8A.5.5 0 0113 13H4a.5.5 0 01-.491-.408L1.01 2H1a1 1 0 01-1-1zm3.14 4l1.25 6h7.218l1.25-6H3.14zM5 14a1 1 0 100 2 1 1 0 000-2zm7 1a1 1 0 11-2 0 1 1 0 012 0z"/>
+          </svg>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="contact-section">
+    <h2>Contáctanos</h2>
+    <form class="contact-form" action="https://formspree.io/f/xeoaoqzw" method="POST">
+      <div class="form-group">
+        <input type="text" id="name" name="name" placeholder=" " required />
+        <label for="name">Nombre</label>
+      </div>
+
+      <div class="form-group">
+        <input type="email" id="email" name="email" placeholder=" " required />
+        <label for="email">Correo electrónico</label>
+      </div>
+
+      <div class="form-group">
+        <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+        <label for="message">Mensaje</label>
+      </div>
+
+      <button type="submit">Enviar mensaje</button>
+    </form>
+
+    <p style="margin-top: 25px;">O llena el formulario de Google:</p>
+    <a 
+      href="https://docs.google.com/forms/d/e/1FAIpQLSfzP0k0Ffux5KhphzpY8Srmn-FBOZnmI4rxDxdx6PJPUrtOHg/viewform?usp=sf_link" 
+      target="_blank" 
+      class="google-form-button"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 4c0-1.1.9-2 2-2h14a2 2 0 012 2v16a2 2 0 01-2 2H5a2 2 0 01-2-2V4z" fill="#4285F4"/>
+        <path d="M8 12h8v2H8v-2zm0-4h8v2H8V8zm0 8h5v2H8v-2z" fill="#fff"/>
+      </svg>
+      Formulario de Google
+    </a>
+  </section>
+
+</body>
+</html>

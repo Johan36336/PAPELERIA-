@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrito - Papelería Los Gavilanes</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="src/img/logo.png" type="image/x-icon" />
+</head>
+<body>
+  <nav>
+    <img src="src/img/logog.png" alt="Logo Papelería" height="100" />
+    <ul>
+      <li><a href="/Frontend/index.html">INICIO</a></li>
+      <li><a href="/Frontend/productos.html">PRODUCTOS</a></li>
+      <li><a href="/Frontend/contacto.html">CONTACTO</a></li>
+      <li><a href="/Frontend/sucursales.html">SUCURSALES</a></li>
+      <li>
+        <a href="/Frontend/carrito.html" class="carrito-link">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="vertical-align: middle; margin-right: 6px;">
+            <path d="M0 1a1 1 0 011-1h1.5a.5.5 0 01.485.379L3.89 4H14.5a.5.5 0 01.491.592l-1.5 8A.5.5 0 0113 13H4a.5.5 0 01-.491-.408L1.01 2H1a1 1 0 01-1-1zm3.14 4l1.25 6h7.218l1.25-6H3.14zM5 14a1 1 0 100 2 1 1 0 000-2zm7 1a1 1 0 11-2 0 1 1 0 012 0z"/>
+          </svg>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <header class="header-carrito">
+    <h1>Tu Carrito</h1>
+    <p>Revisa los productos que has agregado.</p>
+  </header>
+
+  <section class="carrito" id="carrito">
+    <!-- Aquí se mostrarán los productos -->
+  </section>
+
+  <script>
+    function mostrarCarrito() {
+      const contenedor = document.getElementById("carrito");
+      const carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+      contenedor.innerHTML = ""; // Limpiar antes de agregar
+
+      if (carrito.length === 0) {
+        contenedor.innerHTML = "<p class='carrito-vacio'>Tu carrito está vacío.</p>";
+        return;
+      }
+
+      let total = 0;
+      carrito.forEach((producto, index) => {
+        total += producto.precio;
+        const div = document.createElement("div");
+        div.classList.add("producto-carrito");
+        div.innerHTML = `
+          <img src="${producto.imagen}" alt="${producto.nombre}" />
+          <div class="detalle-producto">
+            <h3>${producto.nombre}</h3>
+            <p>Precio: $${producto.precio.toFixed(2)} MXN</p>
+          </div>
+          <button onclick="eliminarDelCarrito(${index})" aria-label="Eliminar ${producto.nombre}">Eliminar</button>
+        `;
+        contenedor.appendChild(div);
+      });
+
+      const totalDiv = document.createElement("div");
+      totalDiv.classList.add("total-carrito");
+      totalDiv.innerHTML = `<h2>Total: $${total.toFixed(2)} MXN</h2>`;
+      contenedor.appendChild(totalDiv);
+    }
+
+    function eliminarDelCarrito(indice) {
+      const carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+      carrito.splice(indice, 1);
+      localStorage.setItem("carrito", JSON.stringify(carrito));
+      mostrarCarrito();
+    }
+
+    window.onload = mostrarCarrito;
+  </script>
+
+  <section class="pago" id="forma-pago">
+    <h2>Forma de Pago (Pruebas)</h2>
+    <form id="payment-form">
+      <div id="card-element"></div>
+      <button id="submit" type="submit">Pagar</button>
+      <div id="error-message" role="alert"></div>
+    </form>
+  </section>
+
+  <script src="https://js.stripe.com/v3/"></script>
+  <script>
+    const stripe = Stripe('pk_test_51RYYhvIgbjw1CrlTu5G80qS2chBAXGSEtzkZdhau1HdOuVEnkhBGBPRftHbGzBsNxQTDH1kJEeEDD8SsocY8jz4400nG0bW0jf');
+
+    const elements = stripe.elements();
+    const cardElement = elements.create('card');
+    cardElement.mount('#card-element');
+
+    const form = document.getElementById('payment-form');
+    const errorMessage = document.getElementById('error-message');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      const carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+      const total = carrito.reduce((acc, item) => acc + item.precio, 0);
+
+      if (carrito.length === 0) {
+        alert("Tu carrito está vacío");
+        return;
+      }
+
+      const {error, paymentMethod} = await stripe.createPaymentMethod({
+        type: 'card',
+        card: cardElement,
+      });
+
+      if (error) {
+        errorMessage.textContent = error.message;
+      } else {
+        errorMessage.textContent = '';
+
+        // Enviar pedido al backend solo si el pago simulado fue exitoso
+        fetch('http://localhost:3000/api/pedido', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ productos: carrito, total })
+        })
+        .then(res => res.json())
+        .then(data => {
+          if (data.success) {
+            alert(`Pago simulado exitoso con ID: ${paymentMethod.id}\nPedido enviado correctamente. ID: ${data.id}\nRecuerda que es solo una prueba.`);
+            localStorage.removeItem("carrito");
+            location.reload();
+          } else {
+            alert('Error al enviar el pedido.');
+          }
+        })
+        .catch(err => {
+          console.error('Error al enviar el pedido:', err);
+          alert('Hubo un error al enviar el pedido.');
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

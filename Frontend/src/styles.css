@@ -1,0 +1,299 @@
+/* You can add global styles to this file, and also import other style files */
+:root{ 
+    --Primary-Blue:#1E3A8A;
+    --Secondary-Blue:#3B82F6;
+    --Light-Blue:#93C5FD;
+    --White:#FFFFFF;
+    --Gray:#6B7280;
+    --Dark-Gray:#374151;
+    --background:#007EC8;
+}
+
+/*--------------------------------------BASE------------------------------------*/
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif 
+}
+/* Suavizado del scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+#inicio {
+    scroll-margin-top: 100px;
+}
+
+/* Estilos de la barra de desplazamiento */
+::-webkit-scrollbar {
+    width: 8px; /* Ancho de la barra */
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 30px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #bbb;
+}
+
+/* ----------------------------------- NAV BAR ----------------------------------- */
+nav {
+    background-color: var(--Primary-Blue); 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    box-sizing: border-box;
+    color: var(--White);
+    padding: 1em;
+}
+
+/*logo*/
+nav img {
+    width: 35px; 
+    height: auto; 
+}
+
+nav ul {
+    list-style-type: none; /* Sin puntos de lista */
+    margin: 0; 
+    padding: 0; 
+    display: flex; /* Disponer los elementos en una fila */
+    gap: 20px; 
+    align-items: center; 
+}
+
+nav ul li a {
+    color: var(--White); 
+    text-decoration: none; 
+    font-size: 16px; 
+    padding: 5px 10px; 
+    transition: color 0.3s; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif 
+}
+
+nav ul li a:hover {
+    color: var(--Light-Blue); 
+}
+
+nav ul li a.current {
+    border-bottom: 2px solid var(--Light-Blue);
+    padding-bottom: 5px; 
+}
+
+/* Enlace de INICIO */
+nav ul li a[href="#inicio"] {
+    color: var(--Light-Blue); 
+}
+
+
+/*----------------------------------- SECCION INICIO ------------------------------------*/
+
+#inicio {
+    background-image: url(https://img.freepik.com/foto-gratis/utensilios-azules-oficina-escritorio_23-2148169489.jpg?t=st=1738873401~exp=1738877001~hmac=4a051e0326745c85b28c639d32746f015bb9e4caa09034e6ab8a1f754960a4b3&w=1380);
+    background-size: cover; /* Cubrir todo el fondo */
+    background-position: center; 
+    background-repeat: no-repeat; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--White);
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 90vh; 
+    border-bottom: 3px solid var(--Secondary-Blue);
+}
+
+#inicio h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 50%;
+    font-size: 50px;
+    margin: 25px; 
+    padding: 0; 
+    color: var(--White);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); 
+}
+
+#inicio h1 .highlight {
+    color: var(--Light-Blue);
+    text-shadow: 2px 2px 5px rgba(60, 60, 60, 0.5);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#inicio p {
+    padding: 0;
+    font-size: 20px; 
+    margin: 25px; 
+    color: var(--White); 
+    max-width: 450px; /* Máximo ancho del párrafo */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#inicio .btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--Secondary-Blue);
+    color: var(--White);
+    text-decoration: none;
+    font-size: 20px;
+    border: 2px solid var(--Light-Blue);
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    transition: box-shadow 0.5s, background-color 0.5s, color 0.5s; 
+    z-index: 1;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#inicio .btn:hover {
+    box-shadow: 0 0 10px var(--Gray), 0 0 20px var(--Gray), 0 0 30px var(--Gray);
+    background-color: var(--White);
+    color: var(--Primary-Blue);
+}
+
+/* --------------------------------- SECCION MARCAS (inicio) ------------------------------------- */
+
+#Marcas {
+    background-color: var(--Color-Nieve);
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+    box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#Marcas h2 {
+    color: var(--background);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    text-align: center;
+}
+
+/* contenedor  slider */
+#Marcas .slider {
+    width: 75vw;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+    opacity: 90%;
+}
+
+
+#Marcas .slide-track {
+    display: flex;
+    animation: scroll 80s linear infinite;
+    width: calc(200px * 34 * 2);
+}
+
+
+#Marcas .slide {
+    flex: 0 0 auto;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+
+#Marcas .slide img {
+    width: 100%;
+    height: auto;
+    max-width: 100px; 
+    max-height: 100px; 
+}
+
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/*---------------------------------SECCION SOBRE NOSOTROS(inicio)------------------------*/
+
+
+
+#nosotros h2 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    color:var(--background);
+
+    
+}
+
+
+#nosotros {
+    background-color: var(--White);
+    padding: 60px 20px;
+}
+
+#nosotros p{
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Contenedor principal */
+.info {
+    width: 80%;
+    display: block;
+    margin:auto;
+    padding-top: 100px;
+    
+}
+
+.contenido {
+    float: left;
+    width: 55%;
+}
+
+.imagensb {
+    float: right;
+    width: 40%;
+}
+.imagensb img{
+    width: 70%;
+    height: auto;
+    margin-left: 15%;
+}
+
+#nosotros .button a{
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--background);
+    color: var(--White);
+    text-decoration: none;
+    font-size: 20px;
+    border: 2px solid var(--Light-Blue);
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    margin-bottom: 5%;
+    transition: box-shadow 0.5s, background-color 0.5s, color 0.5s; 
+    z-index: 1;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text, .image {
+        width: 100%;
+    }
+
+    .image {
+        margin-top: 20px;
+    }
+}
